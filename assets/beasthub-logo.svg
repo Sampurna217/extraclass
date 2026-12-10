@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" fill="none" role="img" aria-labelledby="beasthub-logo-title">
+  <title id="beasthub-logo-title">BeastHub — Let The Beast Out</title>
+  <defs>
+    <linearGradient id="beastFlame" x1="12" y1="10" x2="96" y2="106" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF2E17"/>
+      <stop offset="100%" stop-color="#B81409"/>
+    </linearGradient>
+    <linearGradient id="steelEdge" x1="20" y1="14" x2="92" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A8ABB5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Angular Beast Crest Emblem -->
+  <g transform="translate(8, 8)">
+    <!-- Outer Forged Hex Shield -->
+    <polygon points="52,2 96,24 96,74 52,102 8,74 8,24" fill="#141519" stroke="url(#beastFlame)" stroke-width="3.5"/>
+    <!-- Inner Angular Horns / Beast Brow -->
+    <path d="M22 30 L38 18 L52 34 L66 18 L82 30 L74 52 L52 44 L30 52 Z" fill="url(#beastFlame)"/>
+    <!-- Fierce Eyes Slits -->
+    <polygon points="31,42 46,47 38,53" fill="#0B0C0E"/>
+    <polygon points="73,42 58,47 66,53" fill="#0B0C0E"/>
+    <!-- Steel Barbell / Fang Jaw -->
+    <path d="M24 62 L36 58 L44 76 L52 64 L60 76 L68 58 L80 62 L68 88 L52 78 L36 88 Z" fill="url(#steelEdge)"/>
+    <!-- Center Slash Accent -->
+    <polygon points="48,49 56,49 52,61" fill="#FF3B1F"/>
+  </g>
+
+  <!-- Wordmark: BEASTHUB -->
+  <g transform="translate(122, 18)">
+    <text x="0" y="48" font-family="'Bebas Neue', 'Oswald', 'Impact', 'Arial Black', sans-serif" font-size="54" font-weight="900" letter-spacing="3" fill="#F5F2EB">
+      BEAST<tspan fill="url(#beastFlame)">HUB</tspan>
+    </text>
+    <!-- Accent Strike Line -->
+    <rect x="2" y="58" width="44" height="3.5" fill="url(#beastFlame)"/>
+    <!-- Tagline: LET THE BEAST OUT -->
+    <text x="54" y="64" font-family="'Barlow Condensed', 'Oswald', 'Arial', sans-serif" font-size="14.5" font-weight="700" letter-spacing="4.2" fill="#B5B8C2">
+      LET THE BEAST OUT
+    </text>
+  </g>
+</svg>

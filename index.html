@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BeastHub | Let The Beast Out — Strength, Conditioning & Athletic Performance</title>
+  <meta name="description" content="BeastHub is a 24/7 strength, powerlifting, and high-output conditioning gym. Let the beast out with competition iron, predator turf, and elite coaching." />
+  <link rel="icon" type="image/svg+xml" href="assets/beasthub-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="BeastHub Home">
+        <svg class="brand-emblem" viewBox="0 0 104 104" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="navFlame" x1="12" y1="8" x2="94" y2="96" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FF5A1F" />
+              <stop offset="55%" stop-color="#FF2E17" />
+              <stop offset="100%" stop-color="#B81409" />
+            </linearGradient>
+            <linearGradient id="navSteel" x1="20" y1="14" x2="92" y2="96" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" />
+              <stop offset="100%" stop-color="#A8ABB5" />
+            </linearGradient>
+          </defs>
+          <polygon points="52,2 96,24 96,74 52,102 8,74 8,24" fill="#141519" stroke="url(#navFlame)" stroke-width="4" />
+          <path d="M22 30 L38 18 L52 34 L66 18 L82 30 L74 52 L52 44 L30 52 Z" fill="url(#navFlame)" />
+          <polygon points="31,42 46,47 38,53" fill="#0B0C0E" />
+          <polygon points="73,42 58,47 66,53" fill="#0B0C0E" />
+          <path d="M24 62 L36 58 L44 76 L52 64 L60 76 L68 58 L80 62 L68 88 L52 78 L36 88 Z" fill="url(#navSteel)" />
+          <polygon points="48,49 56,49 52,61" fill="#FF3B1F" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">BEAST<span>HUB</span></span>
+          <span class="brand-tagline">LET THE BEAST OUT</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#programs">Programs</a>
+        <a href="#zones">The Arena</a>
+        <a href="#timetable">Timetable</a>
+        <a href="#calculator">1RM Tool</a>
+        <a href="#membership">Membership</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-primary btn-sm open-pass-modal" data-plan="7-Day Free Trial">
+          Claim Free Pass
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#programs" class="drawer-link">Programs</a>
+      <a href="#zones" class="drawer-link">The Arena</a>
+      <a href="#timetable" class="drawer-link">Timetable</a>
+      <a href="#calculator" class="drawer-link">1RM Tool</a>
+      <a href="#membership" class="drawer-link">Membership</a>
+      <button class="btn btn-primary open-pass-modal drawer-cta" data-plan="7-Day Free Trial">
+        Claim 7-Day Free Pass
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero-gym.jpg" alt="BeastHub Gym interior with power racks and dramatic rim lighting" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          24/7 COMPETITION IRON &bull; PERFORMANCE TURF
+        </div>
+        <h1 class="hero-title">
+          LET THE <span class="text-gradient">BEAST</span> OUT.
+        </h1>
+        <p class="hero-subtitle">
+          Built for lifters, athletes, and relentless finishers. Train on calibrated steel, 50-meter sprint turf, and coach-driven metabolic conditioning under one roof.
+        </p>
+
+        <div class="hero-cta-row">
+          <button class="btn btn-primary btn-lg open-pass-modal" data-plan="7-Day Free Trial">
+            Start Free 7-Day Pass
+          </button>
+          <a href="#programs" class="btn btn-ghost btn-lg">Explore Programs</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-value">18,000</span>
+            <span class="stat-label">SQ FT TRAINING FLOOR</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">14</span>
+            <span class="stat-label">COMPETITION POWER RACKS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">24/7</span>
+            <span class="stat-label">KEYCARD IRON ACCESS</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">60+</span>
+            <span class="stat-label">WEEKLY COACHED SESSIONS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker Banner -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <span>BEASTHUB ATHLETICS</span>
+        <span>&bull;</span>
+        <span>LET THE BEAST OUT</span>
+        <span>&bull;</span>
+        <span>POWERLIFTING</span>
+        <span>&bull;</span>
+        <span>HYPERTROPHY</span>
+        <span>&bull;</span>
+        <span>METCON CONDITIONING</span>
+        <span>&bull;</span>
+        <span>COMBAT LAB</span>
+        <span>&bull;</span>
+        <span>RECOVERY SAUNA &amp; COLD PLUNGE</span>
+        <span>&bull;</span>
+        <span>BEASTHUB ATHLETICS</span>
+        <span>&bull;</span>
+        <span>LET THE BEAST OUT</span>
+        <span>&bull;</span>
+        <span>POWERLIFTING</span>
+        <span>&bull;</span>
+        <span>HYPERTROPHY</span>
+        <span>&bull;</span>
+        <span>METCON CONDITIONING</span>
+        <span>&bull;</span>
+        <span>COMBAT LAB</span>
+        <span>&bull;</span>
+      </div>
+    </div>
+
+    <!-- Training Programs -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">TRAINING DISCIPLINES</span>
+          <h2 class="section-title">FORGED FOR RAW OUTPUT</h2>
+          <p class="section-desc">
+            Every program at BeastHub follows progressive overload, measurable splits, and zero fluff. Pick your track or mix all four.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card">
+            <div class="program-top">
+              <span class="program-tag">01 / STRENGTH</span>
+              <span class="intensity-badge">INTENSITY: MAX</span>
+            </div>
+            <h3>IRON PIT POWER</h3>
+            <p>
+              Barbell-first programming built around squat, bench, deadlift, and overhead press with velocity tracking and competition racks.
+            </p>
+            <ul class="program-meta">
+              <li><strong>60 MIN</strong> &bull; Small Group / Open Pit</li>
+              <li>Eleiko &amp; Rogue calibrated plates</li>
+            </ul>
+            <button class="card-link open-pass-modal" data-plan="Iron Pit Power Trial">Book Strength Session &rarr;</button>
+          </article>
+
+          <article class="program-card">
+            <div class="program-top">
+              <span class="program-tag">02 / HYPERTROPHY</span>
+              <span class="intensity-badge">INTENSITY: HIGH</span>
+            </div>
+            <h3>APEX PHYSIQUE</h3>
+            <p>
+              Precision muscular development combining heavy compound lifts with plate-loaded prime machines and controlled tempo blocks.
+            </p>
+            <ul class="program-meta">
+              <li><strong>55 MIN</strong> &bull; Upper / Lower Splits</li>
+              <li>Dumbbells up to 160 lbs</li>
+            </ul>
+            <button class="card-link open-pass-modal" data-plan="Apex Physique Trial">Book Hypertrophy Session &rarr;</button>
+          </article>
+
+          <article class="program-card">
+            <div class="program-top">
+              <span class="program-tag">03 / ENGINE</span>
+              <span class="intensity-badge">INTENSITY: REDLINE</span>
+            </div>
+            <h3>PREDATOR METCON</h3>
+            <p>
+              High-output sled drives, ski-erg intervals, kettlebell complexes, and assault bike sprints designed to torch limits.
+            </p>
+            <ul class="program-meta">
+              <li><strong>45 MIN</strong> &bull; Turf &amp; Conditioning Bay</li>
+              <li>Live heart-rate zone pacing</li>
+            </ul>
+            <button class="card-link open-pass-modal" data-plan="Predator Metcon Trial">Book Metcon Session &rarr;</button>
+          </article>
+
+          <article class="program-card">
+            <div class="program-top">
+              <span class="program-tag">04 / COMBAT &amp; MOBILITY</span>
+              <span class="intensity-badge">INTENSITY: MOD-HIGH</span>
+            </div>
+            <h3>STRIKE &amp; REBUILD</h3>
+            <p>
+              Heavy bag conditioning, rotational core power, and deep joint mobility drills so you hit harder and recover faster.
+            </p>
+            <ul class="program-meta">
+              <li><strong>50 MIN</strong> &bull; Combat Zone + Recovery</li>
+              <li>Wraps &amp; mobility tools included</li>
+            </ul>
+            <button class="card-link open-pass-modal" data-plan="Strike & Rebuild Trial">Book Combat Session &rarr;</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The Arena / Facility Zones -->
+    <section class="section section-alt" id="zones">
+      <div class="container zones-layout">
+        <div class="zones-visual">
+          <div class="visual-frame">
+            <img src="assets/training-zone.jpg" alt="Athlete chalking hands by heavy dumbbells on BeastHub turf" />
+            <div class="visual-caption">
+              <span class="caption-code">ZONE // 01–04</span>
+              <strong>NO WAITING FOR RACKS. NO COMMERCIAL GIMMICKS.</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="zones-content">
+          <span class="eyebrow">THE FACILITY</span>
+          <h2 class="section-title">BUILT WITHOUT COMPROMISE</h2>
+          <p class="section-desc">
+            Explore the four specialized zones inside BeastHub. Click a zone to inspect specs and equipment.
+          </p>
+
+          <div class="zone-tabs" role="tablist" aria-label="Facility Zones">
+            <button class="zone-tab active" role="tab" aria-selected="true" data-zone="iron">The Iron Pit</button>
+            <button class="zone-tab" role="tab" aria-selected="false" data-zone="turf">Predator Turf</button>
+            <button class="zone-tab" role="tab" aria-selected="false" data-zone="combat">Combat Cage</button>
+            <button class="zone-tab" role="tab" aria-selected="false" data-zone="recovery">Recovery Lab</button>
+          </div>
+
+          <div class="zone-detail-card" id="zoneDetailCard">
+            <div class="zone-detail-head">
+              <h3 id="zoneTitle">THE IRON PIT</h3>
+              <span class="zone-metric" id="zoneMetric">8,500 SQ FT</span>
+            </div>
+            <p id="zoneDesc">
+              Fourteen competition-spec power racks with deadlift platforms, chalk stations at every bay, specialty bars (trap, safety squat, Swiss), and 12,000+ lbs of calibrated steel.
+            </p>
+            <div class="zone-specs" id="zoneSpecs">
+              <span>14 Power Racks</span>
+              <span>Calibrated Kilogram Plates</span>
+              <span>Dumbbells 5–160 lb</span>
+              <span>Chalk Permitted</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Timetable -->
+    <section class="section" id="timetable">
+      <div class="container">
+        <div class="section-head split-head">
+          <div>
+            <span class="eyebrow">WEEKLY SCHEDULE</span>
+            <h2 class="section-title">LOCK IN YOUR SESSION</h2>
+          </div>
+          <div class="filter-pills" role="group" aria-label="Filter classes by discipline">
+            <button class="filter-pill active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="strength">Strength</button>
+            <button class="filter-pill" data-filter="metcon">Metcon</button>
+            <button class="filter-pill" data-filter="combat">Combat</button>
+          </div>
+        </div>
+
+        <div class="day-selector" role="tablist" aria-label="Select day of week">
+          <button class="day-btn active" data-day="mon">MON</button>
+          <button class="day-btn" data-day="tue">TUE</button>
+          <button class="day-btn" data-day="wed">WED</button>
+          <button class="day-btn" data-day="thu">THU</button>
+          <button class="day-btn" data-day="fri">FRI</button>
+          <button class="day-btn" data-day="sat">SAT</button>
+        </div>
+
+        <div class="schedule-list" id="scheduleList" aria-live="polite">
+          <!-- Populated dynamically via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Coaches + Interactive 1RM Calculator -->
+    <section class="section section-alt" id="calculator">
+      <div class="container split-tools">
+        <!-- 1RM Estimator -->
+        <div class="tool-panel">
+          <span class="eyebrow">PERFORMANCE LAB</span>
+          <h2 class="section-title">1RM &amp; TRAINING LOAD ESTIMATOR</h2>
+          <p class="section-desc">
+            Dial in your working sets before you step on the platform. Enter a recent lift to calculate your estimated 1-Rep Max and target working percentages.
+          </p>
+
+          <form class="rm-form" id="rmForm">
+            <div class="input-group">
+              <label for="liftWeight">Weight Lifted (lbs)</label>
+              <input type="number" id="liftWeight" min="20" max="1500" value="225" required />
+            </div>
+            <div class="input-group">
+              <label for="liftReps">Reps Completed (1–12)</label>
+              <input type="number" id="liftReps" min="1" max="12" value="5" required />
+            </div>
+          </form>
+
+          <div class="rm-results">
+            <div class="rm-primary">
+              <span>ESTIMATED 1-REP MAX</span>
+              <strong id="rmOutput">263 LBS</strong>
+            </div>
+            <div class="rm-zones">
+              <div class="rm-zone-box">
+                <span>POWER (90%)</span>
+                <strong id="rm90">237 lbs</strong>
+              </div>
+              <div class="rm-zone-box">
+                <span>STRENGTH (80%)</span>
+                <strong id="rm80">210 lbs</strong>
+              </div>
+              <div class="rm-zone-box">
+                <span>HYPERTROPHY (70%)</span>
+                <strong id="rm70">184 lbs</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coaches -->
+        <div class="coaches-panel">
+          <span class="eyebrow">HEAD COACHES</span>
+          <h2 class="section-title">LED BY PROVEN SPECIALISTS</h2>
+          <div class="coach-list">
+            <div class="coach-card">
+              <div class="coach-avatar">MV</div>
+              <div class="coach-info">
+                <div class="coach-top">
+                  <h3>MARCUS VANCE</h3>
+                  <span>CSCS &bull; HEAD OF STRENGTH</span>
+                </div>
+                <p>Former national powerlifting medalist. Specializes in squat biomechanics and raw barbell progression.</p>
+              </div>
+            </div>
+
+            <div class="coach-card">
+              <div class="coach-avatar">KR</div>
+              <div class="coach-info">
+                <div class="coach-top">
+                  <h3>KIRA REYES</h3>
+                  <span>HYROX ELITE &bull; METCON LEAD</span>
+                </div>
+                <p>Builds ruthless aerobic engines and sled conditioning protocols for hybrid athletes and competitors.</p>
+              </div>
+            </div>
+
+            <div class="coach-card">
+              <div class="coach-avatar">DK</div>
+              <div class="coach-info">
+                <div class="coach-top">
+                  <h3>DARIUS KNOX</h3>
+                  <span>MUAY THAI &amp; MOBILITY</span>
+                </div>
+                <p>12-year striking coach focused on rotational power, explosive conditioning, and bulletproof shoulders.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Membership Tiers -->
+    <section class="section" id="membership">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="eyebrow">JOIN THE PACK</span>
+          <h2 class="section-title">MEMBERSHIP PLANS</h2>
+          <p class="section-desc">No hidden initiation fees. Cancel anytime with 30 days notice.</p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing cycle">
+            <button class="billing-btn active" data-billing="monthly">Monthly</button>
+            <button class="billing-btn" data-billing="annual">Annual <span class="save-badge">SAVE 20%</span></button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>IRON ACCESS</h3>
+              <p>24/7 open-gym access to the full strength floor and turf.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="69" data-annual="55">69</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="plan-features">
+              <li>24/7 keycard access to all racks &amp; turf</li>
+              <li>Locker rooms &amp; post-lift showers</li>
+              <li>Free 1-on-1 movement onboarding</li>
+              <li>Guest pass once per month</li>
+            </ul>
+            <button class="btn btn-ghost btn-full open-pass-modal" data-plan="Iron Access">Choose Iron Access</button>
+          </article>
+
+          <article class="pricing-card featured">
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="plan-header">
+              <h3>BEAST UNLIMITED</h3>
+              <p>Full 24/7 access plus unlimited coach-led classes and Recovery Lab.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="119" data-annual="95">119</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="plan-features">
+              <li>Everything in Iron Access (24/7 floor)</li>
+              <li>Unlimited Power, Metcon &amp; Combat classes</li>
+              <li>Unlimited Infrared Sauna &amp; Cold Plunge</li>
+              <li>Quarterly InBody composition scans</li>
+            </ul>
+            <button class="btn btn-primary btn-full open-pass-modal" data-plan="Beast Unlimited">Let The Beast Out</button>
+          </article>
+
+          <article class="pricing-card">
+            <div class="plan-header">
+              <h3>APEX COACHING</h3>
+              <p>Custom periodized programming and weekly 1-on-1 coaching sessions.</p>
+            </div>
+            <div class="plan-price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="249" data-annual="199">249</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="plan-features">
+              <li>Everything in Beast Unlimited</li>
+              <li>4x Private 1-on-1 training sessions/mo</li>
+              <li>Custom macro &amp; hypertrophy split plan</li>
+              <li>Dedicated locker + laundry service</li>
+            </ul>
+            <button class="btn btn-ghost btn-full open-pass-modal" data-plan="Apex Coaching">Apply for Apex</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <span class="eyebrow">READY WHEN YOU ARE</span>
+          <h2>YOUR FIRST 7 DAYS ARE ON US.</h2>
+          <p>Step onto the floor, test the iron, hit a Predator Metcon class, and feel the BeastHub standard firsthand.</p>
+        </div>
+        <button class="btn btn-primary btn-lg open-pass-modal" data-plan="7-Day Free Trial">
+          Claim Your 7-Day Pass
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand-lockup">
+          <svg class="brand-emblem" viewBox="0 0 104 104" fill="none" aria-hidden="true">
+            <polygon points="52,2 96,24 96,74 52,102 8,74 8,24" fill="#141519" stroke="#FF3B1F" stroke-width="4" />
+            <path d="M22 30 L38 18 L52 34 L66 18 L82 30 L74 52 L52 44 L30 52 Z" fill="#FF3B1F" />
+            <polygon points="31,42 46,47 38,53" fill="#0B0C0E" />
+            <polygon points="73,42 58,47 66,53" fill="#0B0C0E" />
+            <path d="M24 62 L36 58 L44 76 L52 64 L60 76 L68 58 L80 62 L68 88 L52 78 L36 88 Z" fill="#E5E7EB" />
+            <polygon points="48,49 56,49 52,61" fill="#FF3B1F" />
+          </svg>
+          <div class="brand-text">
+            <span class="brand-name">BEAST<span>HUB</span></span>
+            <span class="brand-tagline">LET THE BEAST OUT</span>
+          </div>
+        </a>
+        <p>740 Foundry District Blvd, Suite 100<br />Open 24/7 for Members &bull; Staffed 6AM–9PM Daily</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>TRAINING</h4>
+        <a href="#programs">Iron Pit Power</a>
+        <a href="#programs">Apex Physique</a>
+        <a href="#programs">Predator Metcon</a>
+        <a href="#programs">Strike &amp; Rebuild</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>CLUB</h4>
+        <a href="#zones">Facility Zones</a>
+        <a href="#timetable">Weekly Timetable</a>
+        <a href="#calculator">1RM Estimator</a>
+        <a href="#membership">Memberships</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>DIRECT LINE</h4>
+        <a href="mailto:hello@beasthub.fit">hello@beasthub.fit</a>
+        <a href="tel:+15550192834">(555) 019-2834</a>
+        <span class="footer-note">IG / YT: @beasthub.gym</span>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 BEASTHUB ATHLETICS. ALL RIGHTS RESERVED.</span>
+      <span class="footer-motto">LET THE BEAST OUT</span>
+    </div>
+  </footer>
+
+  <!-- Free Pass / Trial Modal -->
+  <div class="modal-backdrop" id="passModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" aria-label="Close modal">&times;</button>
+
+      <div id="modalFormWrap">
+        <span class="eyebrow">BEASTHUB ACCESS PASS</span>
+        <h2 id="modalTitle">CLAIM YOUR PASS</h2>
+        <p class="modal-sub">Lock in your spot on the floor. Zero pressure, instant activation.</p>
+
+        <form id="passForm" class="modal-form">
+          <div class="input-group">
+            <label for="memberName">Full Name</label>
+            <input type="text" id="memberName" placeholder="e.g. Jordan Mercer" required />
+          </div>
+          <div class="input-group">
+            <label for="memberEmail">Email Address</label>
+            <input type="email" id="memberEmail" placeholder="jordan@example.com" required />
+          </div>
+          <div class="input-group">
+            <label for="memberPlan">Selected Track / Plan</label>
+            <select id="memberPlan">
+              <option value="7-Day Free Trial">7-Day Free Trial Pass</option>
+              <option value="Iron Access">Iron Access ($69/mo)</option>
+              <option value="Beast Unlimited">Beast Unlimited ($119/mo)</option>
+              <option value="Apex Coaching">Apex Coaching ($249/mo)</option>
+              <option value="Iron Pit Power Trial">Iron Pit Power Trial</option>
+              <option value="Apex Physique Trial">Apex Physique Trial</option>
+              <option value="Predator Metcon Trial">Predator Metcon Trial</option>
+              <option value="Strike & Rebuild Trial">Strike &amp; Rebuild Trial</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full btn-lg">Activate My Pass</button>
+        </form>
+      </div>
+
+      <div id="modalSuccessWrap" class="modal-success" hidden>
+        <div class="success-badge">PASS ACTIVATED</div>
+        <h3>WELCOME TO BEASTHUB</h3>
+        <p id="successMessage">Your pass is ready at the front desk.</p>
+        <div class="pass-ticket">
+          <span>ACCESS CODE</span>
+          <strong id="passCode">BH-9042-OUT</strong>
+          <small id="passPlanDisplay">7-Day Free Trial</small>
+        </div>
+        <button class="btn btn-ghost btn-full" id="doneModal">Back to Site</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
